@@ -1,0 +1,19 @@
+name: tfm-brca
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - scipy
+  - jupyter
+  - pip
+  - pip:
+      - xgboost
+      - tensorflow
+      - lifelines
+      - scikit-posthocs

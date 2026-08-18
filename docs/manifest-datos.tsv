@@ -1,0 +1,4 @@
+id-muestra	origen	fecha-descarga	tipo-dato	ruta	checksum	sensible	notas
+TCGA-BRCA-rnaseq	GDC/TCGAbiolinks	PENDIENTE	RNA-Seq counts	data/processed/rnaseq_counts_raw.csv	PENDIENTE	no	STAR-Counts, GDC
+TCGA-BRCA-clinical	GDC/TCGAbiolinks	PENDIENTE	Clínico	data/processed/clinical_data.csv	PENDIENTE	no	BCR Biotab
+TCGA-BRCA-pam50	GDC/TCGAbiolinks	PENDIENTE	Subtipo molecular	data/processed/pam50_subtypes.csv	PENDIENTE	no	Incluido en colData

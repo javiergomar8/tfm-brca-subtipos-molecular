@@ -1,0 +1,23 @@
+data/raw/gdc_download/
+*.csv
+*.pyc
+__pycache__/
+.ipynb_checkpoints/
+.Rproj.user/
+.RData
+.Rhistory
+
+# Modelos entrenados y datos binarios pesados (no se versionan en Git)
+*.joblib
+*.keras
+*.npz
+*.rds
+
+# Sistema
+.DS_Store
+.env
+
+# Configuracion local del editor (no se comparte)
+.vscode/
+.idea/
+
